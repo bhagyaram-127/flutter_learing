@@ -31,7 +31,7 @@ class MyRowWidget extends StatelessWidget {
         // ),
         Icon(
           Icons.favorite,
-          color: Colors.white,
+          color: Colors.red,
         ),
         // Icon(
         //   Icons.onetwothree,

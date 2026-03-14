@@ -13,14 +13,14 @@ class IndianFlag extends StatelessWidget {
             color: Colors.blue,
             borderRadius: BorderRadius.all(Radius.circular(20)),
             gradient: LinearGradient(
-              colors: [Colors.orange,Colors.white,Colors.green],
+              colors: [Colors.black,Colors.red,],
               begin: Alignment.topLeft,
               end: Alignment.topRight,
             )
         ),
         child: Center(
           child: Text(
-            "INDIA",
+            "RCB",
             style: TextStyle(
               color: Colors.blue,
               fontWeight: FontWeight.bold,
